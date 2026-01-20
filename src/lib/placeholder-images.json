@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "deck-1",
+      "description": "Abstract neural network visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1738082956233-b8f1803411d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMG5ldHdvcmt8ZW58MHx8fHwxNzY4OTM5ODI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract network"
+    },
+    {
+      "id": "deck-2",
+      "description": "Japanese characters on wooden blocks",
+      "imageUrl": "https://images.unsplash.com/photo-1758401732965-0b43223ce562?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxqYXBhbmVzZSUyMGNoYXJhY3RlcnN8ZW58MHx8fHwxNzY4OTQ4MjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "japanese characters"
+    },
+    {
+      "id": "deck-3",
+      "description": "Anatomy illustration of the human heart",
+      "imageUrl": "https://images.unsplash.com/photo-1715111965532-909237bb57c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmF0b215JTIwaGVhcnR8ZW58MHx8fHwxNzY4OTQ4MjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "anatomy heart"
+    },
+    {
+      "id": "deck-4",
+      "description": "Lines of code on a dark screen",
+      "imageUrl": "https://images.unsplash.com/photo-1753998943413-8cba1b923c0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2ODg4Njc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "deck-5",
+      "description": "World map showing continents",
+      "imageUrl": "https://images.unsplash.com/photo-1562504208-03d85cc8c23e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29ybGQlMjBtYXB8ZW58MHx8fHwxNzY4ODc3NjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "world map"
+    },
+    {
+      "id": "deck-6",
+      "description": "A collection of legal books and a gavel",
+      "imageUrl": "https://images.unsplash.com/photo-1575282343536-469af953c6e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYXclMjBib29rc3xlbnwwfHx8fDE3Njg4NTQwNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law books"
+    }
+  ]
 }

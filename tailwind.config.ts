@@ -10,9 +10,12 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
-        code: ['monospace'],
+        body: ['Literata', 'serif'],
+        headline: ['"Space Grotesk"', 'sans-serif'],
+        code: ['"Source Code Pro"', 'monospace'],
+      },
+      backgroundImage: {
+        'grid-white/[0.05]': 'linear-gradient(90deg, transparent 24px, rgba(255, 255, 255, 0.05) 25px, rgba(255, 255, 255, 0.05) 26px, transparent 27px, transparent 79px), linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px)',
       },
       colors: {
         background: 'hsl(var(--background))',
